@@ -1,0 +1,24 @@
+CODEXEL - License and Use Agreement
+
+Developer and publisher
+Demiyan Dissanayake | Software Engineer | Dankotuwa, Sri Lanka
+Founder, CEO and Lead Software Engineer at Dexel Software Solutions
+Founder and ICT Educator at ICT PRIME
+BSc (Hons) Software Engineering undergraduate, IIC University of Technology
+Full-stack engineer, cybersecurity researcher, CTF player and technology entrepreneur
+Professional email: dexelsoftwaresolutions@gmail.com
+Developer GitHub: https://github.com/DemiyanDissanayake
+Organization: https://github.com/Dexel-Software-Solutions
+Project: https://github.com/Dexel-Software-Solutions/CODEXEL-AI-MEETING-ASSISTANT
+
+CODEXEL uses OpenAI services for AI features. On startup and every six hours, the app contacts GitHub for public release metadata. Update checks do not include your API key, audio, questions or project files. Update now opens the project repository in your browser.
+
+Terms of use
+
+By choosing I Agree, you agree to use CODEXEL only where permitted by your institution, instructor and other participants. Obtain permission before capturing or processing audio. Follow the rules of any assessment.
+
+Codex mode recognizes English speech locally and sends questions to Codex. API mode sends audio for transcription and questions to OpenAI and may incur charges. Recent questions and answers may be included.
+
+Linking a project allows relevant source excerpts and file paths to be sent to the selected AI service. Only link projects you are authorized to share. Remove confidential content and credentials before linking. Filtering cannot detect every secret.
+
+Review answers for accuracy before relying on them. Third-party software retains its own licenses. See README.txt and the included license files.
